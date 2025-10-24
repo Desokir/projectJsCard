@@ -1,0 +1,33 @@
+#gallery {
+
+    background-color: rgb(255, 255, 255);
+    width: 20%;
+       object-fit: cover;
+       overflow: hidden;     
+       font-style: bold; 
+       border: 1px black solid;
+       
+
+}
+img {
+
+    max-width: 100%;
+      height: auto;
+      
+     
+}
+
+p{
+    text-decoration: none;
+    color: black;
+}
+#topProdash {
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 5px rgba(126, 126, 126, 0);
+    background-color: rgba(243, 243, 14, 0.87);
+    max-width: fit-content;
+}
+#gallery:hover {
+    width:20.5%;
+
+}

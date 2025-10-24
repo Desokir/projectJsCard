@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Famous People Quotes</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <a href="./stranica.html">
+  <div id="gallery">
+    <p id="topProdash">Top prodash</p>
+    <img src="" alt="Main image" id="mainImage">
+    <p id="quote"></p>
+    <p id="quote2"></p>
+    <div>
+        
+    </div>
+
+</div>
+</a>
+
+  <script>
+    class Card {
+      constructor(img, quote, color) {
+        this.img = img;
+        this.quote = quote;
+        this.color = color;
+      }
+    }
+
+    const cards = [
+    new Card("https://content.rozetka.com.ua/goods/images/big/576000500.jpg", "Ноутбук Acer Nitro Lite NL16-71G-56P7 (NH.DAAEU.001) Shale Black / 16” IPS WUXGA 165 Гц / Intel Core i5-13420H / RAM 16 ГБ / SSD 512 ГБ / nVidia GeForce RTX 3050, 6 ГБ", "36 999₴" ),
+      
+
+
+    ];
+
+    let index = 0;
+    const mainImage = document.getElementById("mainImage");
+    const quote = document.getElementById("quote");
+    const quote2 = document.getElementById("quote2");
+    const gallery = document.getElementById("gallery");
+
+  
+    
+    function showCard(i) {
+      const card = cards[i];
+      mainImage.src = card.img;
+      quote.textContent = "Ноутбук Acer Nitro Lite NL16-71G-56P7 (NH.DAAEU.001) Shale Black / 16” IPS WUXGA 165 Гц / Intel Core i5-13420H / RAM 16 ГБ / SSD 512 ГБ / nVidia GeForce RTX 3050, 6 ГБ";
+      quote2.textContent = "36 999₴";
+      gallery.style.backgroundColor = card.color;
+    }
+
+    showCard(index);
+  </script>
+</body>
+
+</html>
